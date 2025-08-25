@@ -4,10 +4,10 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red.svg)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
-[![Stars](https://img.shields.io/github/stars/yourusername/flux-edge-optimization?style=social)](https://github.com/yourusername/flux-edge-optimization)
-[![Forks](https://img.shields.io/github/forks/yourusername/flux-edge-optimization?style=social)](https://github.com/yourusername/flux-edge-optimization)
-[![Issues](https://img.shields.io/github/issues/yourusername/flux-edge-optimization)](https://github.com/yourusername/flux-edge-optimization/issues)
-[![PRs](https://img.shields.io/github/issues-pr/yourusername/flux-edge-optimization)](https://github.com/yourusername/flux-edge-optimization/pulls)
+[![Stars](https://img.shields.io/github/stars/yourusername/flux-edge-optimization?style=social)](https://github.com/Manojbhat09/flux-edge-imagen-optimization)
+[![Forks](https://img.shields.io/github/forks/yourusername/flux-edge-optimization?style=social)](https://github.com/Manojbhat09/flux-edge-imagen-optimization)
+[![Issues](https://img.shields.io/github/issues/yourusername/flux-edge-optimization)](https://github.com/Manojbhat09/flux-edge-imagen-optimization/issues)
+[![PRs](https://img.shields.io/github/issues-pr/yourusername/flux-edge-optimization)](https://github.com/Manojbhat09/flux-edge-imagen-optimization/pulls)
 
 > **🎯 Transform your FLUX models into lightning-fast edge devices with state-of-the-art neural network optimization!**
 
@@ -345,27 +345,6 @@ pytest tests/test_evaluation.py
 pytest tests/test_hooks.py
 ```
 
-### **📝 Code Quality**
-```bash
-# Format code
-black src/ tests/
-
-# Lint code
-flake8 src/ tests/
-
-# Type checking
-mypy src/
-```
-
-### **📚 Documentation**
-```bash
-# Build docs
-cd docs
-make html
-
-# Serve locally
-python -m http.server 8000
-```
 
 ## 📚 **Documentation**
 
@@ -379,25 +358,6 @@ python -m http.server 8000
 
 [![Star History Chart](https://api.star-history.com/svg?repos=yourusername/flux-edge-optimization&type=Date)](https://star-history.com/#yourusername/flux-edge-optimization&Date)
 
-## 🏆 **Community & Support**
-
-### **💬 Get Help**
-- **GitHub Issues**: [Report bugs](https://github.com/yourusername/flux-edge-optimization/issues)
-- **Discussions**: [Ask questions](https://github.com/yourusername/flux-edge-optimization/discussions)
-- **Discord**: [Join our community](https://discord.gg/your-invite)
-
-### **📰 Stay Updated**
-- **Newsletter**: [Subscribe for updates](https://yournewsletter.com)
-- **Twitter**: [Follow us](https://twitter.com/yourusername)
-- **Blog**: [Read our latest posts](https://yourblog.com)
-
-### **🤝 Show Support**
-If this project helps you, please consider:
-- ⭐ **Starring the repository**
-- 🔀 **Forking for your own projects**
-- 💬 **Sharing with your network**
-- ☕ **Buying us a coffee** (if you want to support development)
-
 ## 📄 **License**
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -407,14 +367,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **FLUX.1-schnell** by [Black Forest Labs](https://huggingface.co/black-forest-labs)
 - **EdgeMaxxing Contest** organizers
 - **PyTorch** and **Diffusers** communities
-- **All contributors** who made this project possible
-
-## 📞 **Contact**
-
-- **GitHub**: [@yourusername](https://github.com/yourusername)
-- **Email**: [your.email@example.com](mailto:your.email@example.com)
-- **Twitter**: [@yourusername](https://twitter.com/yourusername)
-- **LinkedIn**: [Your Name](https://linkedin.com/in/yourprofile)
 
 ---
 
